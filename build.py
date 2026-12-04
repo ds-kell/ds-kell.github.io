@@ -79,7 +79,7 @@ CONTENT = {
         ],
         "os": [
           ("windows", "Windows", "<code>ConvertApp_…_x64-setup.exe</code>", "SmartScreen warning? <b>More info → Run anyway</b>."),
-          ("mac", "macOS", "<code>…_aarch64.dmg</code> (Apple M chip) or <code>…_x64.dmg</code> (Intel)", "Drag to Applications, then right-click → <b>Open</b>."),
+          ("mac", "macOS", "<code>…_aarch64.dmg</code> (Apple M chip) or <code>…_x64.dmg</code> (Intel)", "Drag to Applications and open it. Blocked (<i>Apple could not verify…</i>)? Click <b>Done</b>, then <b>System Settings → Privacy &amp; Security → Open Anyway</b>."),
           ("linux", "Linux", "<code>.deb</code> (Ubuntu/Debian) or <code>.AppImage</code>", "<code>chmod +x</code> the AppImage, then run it."),
         ],
         "note": "Images, Markdown and HTML work right away. For Word, PDF and Office the app tells you which free tool to install (Pandoc, LibreOffice, or Edge/Chrome).",
@@ -98,7 +98,7 @@ CONTENT = {
         ],
         "os": [
           ("windows", "Windows", "<code>.msi</code>, or <code>auto-clicker-windows-portable.zip</code> (no install)", "SmartScreen warning? <b>More info → Run anyway</b>."),
-          ("mac", "macOS", "<code>.dmg</code>: <code>arm64</code> (Apple M chip) or <code>x64</code> (Intel)", "Right-click → <b>Open</b>, then allow it in Privacy &amp; Security → <b>Accessibility</b>."),
+          ("mac", "macOS", "<code>.dmg</code>: <code>arm64</code> (Apple M chip) or <code>x64</code> (Intel)", "Drag to Applications and open it. Blocked (<i>Apple could not verify…</i>)? Click <b>Done</b>, then <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Then allow it under Privacy &amp; Security → <b>Accessibility</b>."),
           ("linux", "Linux", "<code>.deb</code> or <code>.tar.gz</code>", "Global hotkeys need an X11 session (not Wayland)."),
         ],
         "button": "Download Auto Clicker",
@@ -169,7 +169,7 @@ CONTENT = {
         ],
         "os": [
           ("windows", "Windows", "<code>ConvertApp_…_x64-setup.exe</code>", "SmartScreen cảnh báo? Bấm <b>More info → Run anyway</b>."),
-          ("mac", "macOS", "<code>…_aarch64.dmg</code> (chip Apple M) hoặc <code>…_x64.dmg</code> (Intel)", "Kéo vào Applications, rồi chuột phải → <b>Open</b>."),
+          ("mac", "macOS", "<code>…_aarch64.dmg</code> (chip Apple M) hoặc <code>…_x64.dmg</code> (Intel)", "Kéo vào Applications rồi mở. Bị chặn (<i>Apple could not verify…</i>)? Bấm <b>Done</b>, rồi vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Vẫn mở</b>."),
           ("linux", "Linux", "<code>.deb</code> (Ubuntu/Debian) hoặc <code>.AppImage</code>", "<code>chmod +x</code> file AppImage rồi chạy."),
         ],
         "note": "Ảnh, Markdown, HTML dùng được ngay. Với Word, PDF, Office, app sẽ chỉ rõ cần cài thêm công cụ miễn phí nào (Pandoc, LibreOffice, hoặc Edge/Chrome).",
@@ -188,7 +188,7 @@ CONTENT = {
         ],
         "os": [
           ("windows", "Windows", "<code>.msi</code>, hoặc <code>auto-clicker-windows-portable.zip</code> (giải nén là chạy)", "SmartScreen cảnh báo? Bấm <b>More info → Run anyway</b>."),
-          ("mac", "macOS", "<code>.dmg</code>: <code>arm64</code> (chip Apple M) hoặc <code>x64</code> (Intel)", "Chuột phải → <b>Open</b>, rồi cấp quyền ở Quyền riêng tư &amp; Bảo mật → <b>Trợ năng</b>."),
+          ("mac", "macOS", "<code>.dmg</code>: <code>arm64</code> (chip Apple M) hoặc <code>x64</code> (Intel)", "Kéo vào Applications rồi mở. Bị chặn (<i>Apple could not verify…</i>)? Bấm <b>Done</b>, rồi vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Vẫn mở</b>. Sau đó cấp quyền ở Quyền riêng tư &amp; Bảo mật → <b>Trợ năng</b>."),
           ("linux", "Linux", "<code>.deb</code> hoặc <code>.tar.gz</code>", "Phím tắt toàn cục cần phiên X11 (không chạy trên Wayland)."),
         ],
         "button": "Tải Auto Clicker",
