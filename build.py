@@ -9,7 +9,7 @@ from pathlib import Path
 
 SITE = "https://ds-kell.github.io"
 GH = "https://github.com/ds-kell"
-REPO = {"notify": "fix-noti-xiaomi", "convert": "convert-multi-file", "clicker": "kell-auto-clicker"}
+REPO = {"notify": "fix-noti-xiaomi", "convert": "convert-multi-file", "clicker": "kell-auto-clicker", "toeic": "toeic-app"}
 PAYPAL = "https://paypal.me/truyennt"
 BANK = ("VietinBank", "NGUYEN TUAN TRUYEN", "106879464361")
 
@@ -17,25 +17,26 @@ ICONS = {
     "notify": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/><circle cx="19" cy="19" r="2.2" fill="currentColor" stroke="none"/></svg>',
     "convert": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg>',
     "clicker": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9l5 12 1.8-5.2L21 14Z"/><path d="M7.2 2.2 8 5.1M5.1 8l-2.9-.8M14 4.1 12 6.2M6.2 12l-2.1 2"/></svg>',
+    "toeic": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7.5 12 3l10 4.5-10 4.5Z"/><path d="M6 9.7V15c0 1.7 2.7 3 6 3s6-1.3 6-3V9.7"/><path d="M22 7.5V13"/></svg>',
     "heart": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg>',
     "download": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>',
 }
 CURRENT = ' aria-current="true"'
-ACCENT = {"notify": "a-orange", "convert": "a-blue", "clicker": "a-violet"}
+ACCENT = {"notify": "a-orange", "convert": "a-blue", "clicker": "a-violet", "toeic": "a-green"}
 
 CONTENT = {
   "en": {
     "path": "", "html_lang": "en", "og_locale": "en_US", "currency": "USD",
-    "title": "Fix Xiaomi Notification Delay, Remove Bloatware, Free File Converter &amp; Auto Clicker | ds-kell",
-    "description": "Free open-source apps: HyperOS Toolkit fixes late notifications on Xiaomi HyperOS/MIUI, removes bloatware and system ads, and puts Gemini, ChatGPT or Claude on the power button, without root; ConvertApp converts images, PDF, Word, Excel offline; Kell Auto Clicker records and replays mouse and keyboard.",
-    "og_title": "Free tools: Xiaomi notification fix, file converter, auto clicker",
-    "og_description": "No root, no ads, no account. Download for Android, Windows, macOS and Linux.",
+    "title": "Fix Xiaomi Notification Delay, Free File Converter, Auto Clicker &amp; TOEIC App | ds-kell",
+    "description": "Free open-source apps: HyperOS Toolkit fixes late notifications on Xiaomi HyperOS/MIUI, removes bloatware and system ads, and puts Gemini, ChatGPT or Claude on the power button, without root; ConvertApp converts images, PDF, Word, Excel offline; Kell Auto Clicker records and replays mouse and keyboard; TOEIC Mỗi Ngày teaches TOEIC vocabulary and grammar offline on iPhone and Android.",
+    "og_title": "Free tools: Xiaomi notification fix, file converter, auto clicker, TOEIC app",
+    "og_description": "No root, no ads, no account. Download for Android, iPhone, Windows, macOS and Linux.",
     "nav": {"apps": "Apps", "support": "Support", "donate": "Buy me a coffee"},
     "cta_apps": "See the apps", "cta_donate": "Buy me a coffee",
     "after_download": "Saved you some time? <a href=\"#support\">Buy me a coffee ☕</a>",
     "pills": ["100% free", "Open source", "No ads", "No account"],
     "h1": "Small free tools that <em>just fix it</em>",
-    "lead": "Fix late notifications on Xiaomi, convert files without uploading them, and automate repetitive clicks. Nothing is sent anywhere.",
+    "lead": "Fix late notifications on Xiaomi, convert files without uploading them, automate repetitive clicks, and learn TOEIC on your phone. Nothing is sent anywhere.",
     "go": "How to install →", "install": "How to install", "features": "What it does",
     "download_for": "Download", "source": "Source code", "your_system": "Your system",
     "apps": {
@@ -103,6 +104,24 @@ CONTENT = {
         ],
         "button": "Download Auto Clicker",
       },
+      "toeic": {
+        "name": "TOEIC Mỗi Ngày", "card": "Learn TOEIC every day on iPhone &amp; Android, fully offline",
+        "h2": "TOEIC Mỗi Ngày: free TOEIC vocabulary, grammar &amp; offline dictionary app for iPhone and Android",
+        "chips": ["Android 7+", "iOS 16.4+", "Offline", "Vietnamese UI"],
+        "problem": "<strong>Ten minutes of TOEIC a day, without ads or an account.</strong> Flashcards with spaced repetition, Part 5 grammar drills with Vietnamese explanations, and an offline English–Vietnamese dictionary. Everything stays on your phone.",
+        "features": [
+          "<b>615 TOEIC words</b> in 50 topics: 3D flashcards and Anki-style spaced repetition (SM-2), 4 practice modes including listening and spelling",
+          "<b>Part 5 grammar:</b> 12 topics, 124 questions with explanations, and a <b>30-question / 15-minute mock test</b> scored by topic",
+          "<b>Offline English–Vietnamese dictionary</b> with 106,000+ entries, both directions; save words to your notebook",
+          "XP, streaks, daily goal, 12-week heatmap, badges and a daily study reminder",
+          "Back up and restore your progress as a JSON file. Dark mode, US/UK voice",
+        ],
+        "os": [
+          ("android", "Android", "<code>toeic-moi-ngay-&lt;version&gt;.apk</code>", "Open the file on your phone and allow “Install unknown apps”. Play Protect warning? <b>More details → Install anyway</b>. Updates install over the old version and keep your progress."),
+          ("ios", "iPhone / iPad", "<code>toeic-moi-ngay-&lt;version&gt;.ipa</code>", "Install with <a href=\"https://sideloadly.io\">Sideloadly</a> and your free Apple ID (PC or Mac + cable), then trust your Apple ID in Settings → General → <b>VPN &amp; Device Management</b> and turn on <b>Developer Mode</b>. A free Apple ID needs a reinstall every 7 days (progress is kept); TrollStore installs it permanently."),
+        ],
+        "button": "Download TOEIC Mỗi Ngày",
+      },
     },
     "support": {
       "h2": "Buy me a coffee",
@@ -116,16 +135,16 @@ CONTENT = {
   },
   "vi": {
     "path": "vi/", "html_lang": "vi", "og_locale": "vi_VN", "currency": "VND",
-    "title": "Sửa thông báo trễ, gỡ app rác &amp; đổi trợ lý AI trên Xiaomi, chuyển đổi file, auto click miễn phí",
-    "description": "App miễn phí, mã nguồn mở: HyperOS Toolkit sửa thông báo Zalo, Messenger bị trễ trên Xiaomi HyperOS/MIUI, gỡ app rác và quảng cáo hệ thống, đổi trợ lý nút nguồn sang Gemini, ChatGPT, Claude, không cần root; ConvertApp chuyển ảnh, Word, PDF, Excel không cần mạng; Kell Auto Clicker tự động click chuột.",
-    "og_title": "Sửa thông báo trễ Xiaomi, chuyển đổi file, auto click – miễn phí",
-    "og_description": "Không root, không quảng cáo, không cần tài khoản. Tải cho Android, Windows, macOS, Linux.",
+    "title": "Sửa thông báo trễ Xiaomi, chuyển đổi file, auto click &amp; app học TOEIC miễn phí",
+    "description": "App miễn phí, mã nguồn mở: HyperOS Toolkit sửa thông báo Zalo, Messenger bị trễ trên Xiaomi HyperOS/MIUI, gỡ app rác và quảng cáo hệ thống, đổi trợ lý nút nguồn sang Gemini, ChatGPT, Claude, không cần root; ConvertApp chuyển ảnh, Word, PDF, Excel không cần mạng; Kell Auto Clicker tự động click chuột; TOEIC Mỗi Ngày học từ vựng, ngữ pháp TOEIC offline trên iPhone và Android.",
+    "og_title": "Sửa thông báo trễ Xiaomi, chuyển đổi file, auto click, app học TOEIC – miễn phí",
+    "og_description": "Không root, không quảng cáo, không cần tài khoản. Tải cho Android, iPhone, Windows, macOS, Linux.",
     "nav": {"apps": "Ứng dụng", "support": "Ủng hộ", "donate": "Mời cà phê"},
     "cta_apps": "Xem ứng dụng", "cta_donate": "Mời mình ly cà phê",
     "after_download": "Thấy có ích? <a href=\"#support\">Mời mình ly cà phê ☕</a>",
     "pills": ["Miễn phí 100%", "Mã nguồn mở", "Không quảng cáo", "Không cần tài khoản"],
     "h1": "Công cụ nhỏ, miễn phí, <em>sửa là chạy</em>",
-    "lead": "Sửa thông báo bị trễ trên Xiaomi, chuyển đổi file không cần tải lên mạng, tự động hoá những cú click lặp lại. Không gửi dữ liệu đi đâu cả.",
+    "lead": "Sửa thông báo bị trễ trên Xiaomi, chuyển đổi file không cần tải lên mạng, tự động hoá những cú click lặp lại, và học TOEIC ngay trên điện thoại. Không gửi dữ liệu đi đâu cả.",
     "go": "Xem cách cài →", "install": "Cách cài đặt", "features": "Làm được gì",
     "download_for": "Tải về", "source": "Mã nguồn", "your_system": "Máy của bạn",
     "apps": {
@@ -193,6 +212,24 @@ CONTENT = {
         ],
         "button": "Tải Auto Clicker",
       },
+      "toeic": {
+        "name": "TOEIC Mỗi Ngày", "card": "Học TOEIC mỗi ngày trên iPhone &amp; Android, không cần mạng",
+        "h2": "TOEIC Mỗi Ngày: app học từ vựng, ngữ pháp TOEIC &amp; từ điển Anh – Việt offline miễn phí cho iPhone và Android",
+        "chips": ["Android 7+", "iOS 16.4+", "Không cần mạng", "Tiếng Việt"],
+        "problem": "<strong>Mỗi ngày 10 phút TOEIC, không quảng cáo, không cần tài khoản.</strong> Flashcard có ôn lặp lại ngắt quãng, luyện ngữ pháp Part 5 giải thích bằng tiếng Việt, và từ điển Anh – Việt offline. Mọi dữ liệu nằm trên máy bạn.",
+        "features": [
+          "<b>615 từ TOEIC</b>, 50 chủ đề: flashcard lật 3D, ôn lặp lại ngắt quãng như Anki (SM-2), 4 kiểu luyện gồm nghe và gõ chính tả",
+          "<b>Ngữ pháp Part 5:</b> 12 chủ điểm, 124 câu có giải thích, <b>thi thử 30 câu / 15 phút</b> chấm theo chủ điểm",
+          "<b>Từ điển Anh – Việt offline</b> hơn 106.000 mục, tra 2 chiều, lưu từ vào Sổ tay để ôn",
+          "XP, streak, mục tiêu ngày, heatmap 12 tuần, huy hiệu và thông báo nhắc học hằng ngày",
+          "Sao lưu / khôi phục tiến độ bằng file JSON. Dark mode, giọng đọc Mỹ/Anh",
+        ],
+        "os": [
+          ("android", "Android", "<code>toeic-moi-ngay-&lt;phiên bản&gt;.apk</code>", "Mở file trên điện thoại, cho phép “Cài ứng dụng không rõ nguồn gốc”. Play Protect cảnh báo? Bấm <b>Thêm chi tiết → Vẫn cài đặt</b>. Bản mới cài đè lên bản cũ, giữ nguyên tiến độ."),
+          ("ios", "iPhone / iPad", "<code>toeic-moi-ngay-&lt;phiên bản&gt;.ipa</code>", "Cài bằng <a href=\"https://sideloadly.io\">Sideloadly</a> với Apple ID miễn phí (máy tính Windows/Mac + cáp), rồi tin cậy Apple ID ở Cài đặt → Cài đặt chung → <b>VPN &amp; Quản lý thiết bị</b> và bật <b>Chế độ nhà phát triển</b>. Apple ID miễn phí phải cài lại sau 7 ngày (tiến độ vẫn giữ); có TrollStore thì cài vĩnh viễn."),
+        ],
+        "button": "Tải TOEIC Mỗi Ngày",
+      },
     },
     "support": {
       "h2": "Mời mình ly cà phê",
@@ -219,8 +256,9 @@ SCRIPT = """<script>
     location.replace('vi/' + location.hash);
   }
   // Highlight the download row for the visitor's OS.
-  var ua = navigator.userAgent, os = /Windows/.test(ua) ? 'windows' : /Mac OS X|Macintosh/.test(ua) && !/iPhone|iPad/.test(ua) ? 'mac'
-         : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : null;
+  var ua = navigator.userAgent, os = /Android/.test(ua) ? 'android'
+         : /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+         : /Windows/.test(ua) ? 'windows' : /Mac OS X|Macintosh/.test(ua) ? 'mac' : /Linux/.test(ua) ? 'linux' : null;
   if (os) document.querySelectorAll('.os[data-os="' + os + '"]').forEach(function (el) { el.classList.add('is-you'); });
   // Copy the bank account number.
   document.querySelectorAll('.copy').forEach(function (b) {
@@ -250,8 +288,8 @@ def ld_json(c):
         items.append({
             "@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],
             "inLanguage": c["html_lang"], "description": strip(app["card"]),
-            "operatingSystem": "Android 8+" if key == "notify" else "Windows, macOS, Linux",
-            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": {"notify": "Android 8+", "toeic": "Android 7+, iOS 16.4+"}.get(key, "Windows, macOS, Linux"),
+            "applicationCategory": "EducationalApplication" if key == "toeic" else "UtilitiesApplication",
             "downloadUrl": f"{GH}/{REPO[key]}/releases/latest",
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": c["currency"]},
         })
